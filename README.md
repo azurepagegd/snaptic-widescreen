@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="data/gdpatch/mods/widescreen/icon.png" alt="Widescreen logo" width="128">
+<img src="https://github.com/azurepagegd/snaptic-widescreen/blob/main/icon.png" alt="Widescreen logo" width="128">
 
 # Widescreen
 
